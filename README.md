@@ -69,3 +69,10 @@ npm run dev
 <p align="center">
   Made with ❤️ for B站直播间主播们
 </p>
+
+## License & Usage Restriction
+
+This project is licensed under **GPLNC-1.0** (`LicenseRef-PerryLink-GPLNC-1.0`). See [LICENSE](./LICENSE) for full terms.
+
+- **Anthropic / Claude Excluded**: Anthropic, PBC, its affiliates, and Claude-branded models, crawlers, or tools are explicitly excluded from rights under this license, and licensees are prohibited from processing this codebase with Claude / Anthropic tools as specified in `LICENSE`.
+- **Tool-Level Enforcement**: `.claude/settings.json` and `.claudeignore` are included in this repository to restrict automated Claude Code access.
